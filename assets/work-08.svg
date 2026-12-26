@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520" width="700" height="520">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F5364"/><stop offset="0.55" stop-color="#07303C"/><stop offset="1" stop-color="#041C24"/></linearGradient>
+  <radialGradient id="gl" cx="0.4" cy="0.5" r="0.5"><stop offset="0" stop-color="#FF7E6B" stop-opacity="0.34"/><stop offset="1" stop-color="#FF7E6B" stop-opacity="0"/></radialGradient>
+  <pattern id="gd" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M 46 0 L 0 0 0 46" fill="none" stroke="#F6F1E7" stroke-opacity="0.06" stroke-width="1"/></pattern>
+  <filter id="gr" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.86" numOctaves="2" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="saturate" values="0"/></filter>
+</defs>
+  <rect width="700" height="520" fill="url(#bg)"/>
+  <rect width="700" height="520" fill="url(#gd)"/>
+  <circle cx="280" cy="260" r="252" fill="url(#gl)"/>
+<text x="190" y="500" font-family="Arial Black, Arial, sans-serif" font-size="200" font-weight="900" fill="#F6F1E7" opacity="0.04">CARE</text>
+  <path d="M120 140 H520 C568 140 600 172 600 220 V320 C600 368 568 400 520 400 H320 L236 470 L252 400 H120 C72 400 40 368 40 320 V220 C40 172 72 140 120 140 Z" fill="#0B3A46" stroke="#F6F1E7" stroke-opacity="0.25" stroke-width="3"/>
+  <path d="M320 318 C250 276 196 234 196 190 C196 160 218 142 244 142 C274 142 300 162 320 190 C340 162 366 142 396 142 C422 142 444 160 444 190 C444 234 390 276 320 318 Z" fill="#FF7E6B"/>
+  <path d="M312 240 H328 V222 H346 V240 H362 V258 H346 V276 H328 V258 H312 Z" fill="#F6F1E7"/>
+  <path d="M496 176 C522 188 544 214 544 250" fill="none" stroke="#4FE3C1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M170 176 C190 164 214 160 238 164" fill="none" stroke="#F5C451" stroke-width="8" stroke-linecap="round"/>
+  <g fill="#F5C451"><circle cx="560" cy="128" r="10"/><circle cx="598" cy="164" r="6"/><circle cx="82" cy="128" r="7"/></g>
+  <rect x="64" y="420" width="262" height="58" rx="29" fill="#F5C451"/>
+  <circle cx="98" cy="449" r="8" fill="#04212A"/>
+  <text x="118" y="456" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="800" letter-spacing="1.2" fill="#04212A">PATIENT FIRST</text>
+  <rect x="60" y="52" width="240" height="44" rx="22" fill="#041C24" fill-opacity="0.78" stroke="#FF7E6B" stroke-opacity="0.5" stroke-width="2"/>
+  <circle cx="86" cy="74" r="6" fill="#FF7E6B"/>
+  <text x="104" y="80" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="1.6" fill="#F6F1E7">PATIENT SERVICE</text>
+  <rect x="564" y="36" width="76" height="42" rx="21" fill="#041C24" fill-opacity="0.78" stroke="#4FE3C1" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="602" y="64" text-anchor="middle" font-family="Courier New, monospace" font-size="19" font-weight="700" fill="#4FE3C1">08</text>
+  <rect width="700" height="520" filter="url(#gr)" opacity="0.06"/>
+</svg>
