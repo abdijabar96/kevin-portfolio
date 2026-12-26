@@ -34,7 +34,7 @@ for (const name of fs.readdirSync(path.join(root, 'assets'))) {
 
 // portrait photo and Galaxy Hospital logo from base64 parts
 const readB64 = (parts) =>
-  Buffer.from(parts.map((p) => fs.readFileSync(path.join(root, p), 'utf8')).join('').replace(/\\s+/g, ''), 'base64');
+  Buffer.from(parts.map((p) => fs.readFileSync(path.join(root, p), 'utf8')).join('').replace(/\s+/g, ''), 'base64');
 const photo = readB64(PHOTO_PARTS);
 if (sha256(photo) !== PHOTO_SHA) throw new Error('kevin-photo.webp sha256 mismatch');
 fs.writeFileSync(path.join(dist, 'assets', 'kevin-photo.webp'), photo);
