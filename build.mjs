@@ -14,8 +14,8 @@ const PHOTO_PARTS = ['src/photo.b64.1', 'src/photo.b64.2', 'src/photo.b64.3'];
 const LOGO_PARTS = ['src/logo.b64.1', 'src/logo.b64.2'];
 const PHOTO_SHA = 'c20b84a9ba1eb2b6d14ebad0068b892740435d9dcaef95fadc7fc3af0e7c4a3d';
 const LOGO_SHA = '2faba444d99f1bac7640c1bcd9a3e010f4314c4498dad1ee6423bb476aaf73ff';
-const INDEX_PARTS = ['src/index.part1', 'src/index.part2'];
-const INDEX_SHA = 'c430b7aad747a0688678187fe884d0070671959a37d5bbe973b7ee15a69519e3';
+const INDEX_PARTS = ['src/index.part1', 'src/index.part2', 'src/index.part3'];
+const INDEX_SHA = '5bfdb2f9af14d370b693f57f1d188183f6a9dc7da84a07579a95f2e9f91b7a44';
 
 const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
 
