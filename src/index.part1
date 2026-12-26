@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920">
+<title>Oriango Kevin Onyoni — Medical Laboratory Scientist</title>
+<style>
+  :root {
+    --bg: #062A33;
+    --bg-2: #05242C;
+    --panel: #0A3540;
+    --panel-2: #0F4653;
+    --card-dark: #08303B;
+    --line: rgba(246, 241, 231, 0.14);
+    --line-strong: rgba(246, 241, 231, 0.26);
+    --text: #F6F1E7;
+    --soft: #C8DADB;
+    --muted: #A9C0C2;
+    --mint: #4FE3C1;
+    --mint-soft: #7BF0D6;
+    --gold: #F5C451;
+    --coral: #FF7E6B;
+    --sky: #8FD9F2;
+    --ink: #04212A;
+    --display: "Bricolage Grotesque", "Inter", "Helvetica Neue", Arial, sans-serif;
+    --body: "Inter", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { margin: 0; padding: 0; background: var(--bg); }
+  body {
+    width: 1920px;
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--body);
+    font-size: 21px;
+    line-height: 32px;
+    -webkit-font-smoothing: antialiased;
+  }
+  img { display: block; }
+  a { text-decoration: none; color: inherit; }
+  h1, h2, h3, h4, p { margin: 0; }
+  .container { width: 1500px; margin: 0 auto; }
+  .mono { font-family: "Courier New", Courier, monospace; }
+
+  /* buttons */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 62px;
+    padding: 0 30px;
+    border-radius: 999px;
+    font-family: var(--display);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+  }
+  .btn-mint { background: var(--mint); border: 2px solid var(--mint); color: var(--ink); }
+  .btn-ghost { background: var(--panel); border: 2px solid rgba(246, 241, 231, 0.34); color: var(--text); }
+  .btn-mint:hover { background: var(--mint-soft); border-color: var(--mint-soft); }
+  .btn-ghost:hover { border-color: var(--mint); color: var(--mint); }
+  .btn-small {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 48px;
+    padding: 0 22px;
+    border-radius: 999px;
+    background: var(--panel-2);
+    border: 1px solid rgba(79, 227, 193, 0.55);
+    color: var(--mint);
+    font-family: var(--display);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .btn-small:hover { background: var(--mint); border-color: var(--mint); color: var(--ink); }
+
+  /* header */
+  .site-header { height: 92px; border-bottom: 1px solid var(--line); background: var(--bg); }
+  .header-inner { height: 92px; display: flex; align-items: center; justify-content: space-between; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand-mark { display: block; width: 40px; height: 40px; }
+  .brand-name { font-family: var(--display); font-size: 23px; line-height: 1; font-weight: 800; letter-spacing: 0.05em; }
+  .nav { display: flex; align-items: center; gap: 36px; }
+  .nav a { font-size: 19px; line-height: 24px; font-weight: 500; color: var(--soft); }
+  .nav a:hover { color: var(--mint); }
+  .btn-header { height: 50px; padding: 0 24px; font-size: 19px; }
+
+  /* hero */
+  .hero { position: relative; height: 930px; background: var(--bg); }
+  .hero-word {
+    position: absolute;
+    left: 770px;
+    top: 96px;
+    z-index: 0;
+    font-family: var(--display);
+    font-size: 300px;
+    font-weight: 800;
+    line-height: 0.84;
+    letter-spacing: -0.06em;
+    white-space: nowrap;
+    background: linear-gradient(100deg, #4FE3C1 0%, #8FD9F2 46%, #F5C451 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+  }
+  .hero-glow {
+    position: absolute;
+    left: 900px;
+    top: 90px;
+    z-index: 0;
+    width: 940px;
+    height: 940px;
+    background: radial-gradient(circle, rgba(79, 227, 193, 0.22) 0%, rgba(245, 196, 81, 0.10) 40%, rgba(6, 42, 51, 0) 70%);
+  }
+  .hero-inner { position: relative; height: 930px; z-index: 2; }
+  .hero-copy { position: relative; z-index: 3; width: 560px; padding-top: 96px; }
+  .eyebrow {
+    display: inline-block;
+    padding: 8px 16px 9px;
+    background: var(--panel);
+    border: 1px solid rgba(79, 227, 193, 0.45);
+    border-radius: 999px;
+    color: var(--mint);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 22px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+  .hero h1 {
+    margin: 28px 0 30px;
+    font-family: var(--display);
+    font-size: 132px;
+    font-weight: 800;
+    line-height: 0.92;
+    letter-spacing: -0.05em;
+  }
+  .hero h1 em { font-style: normal; color: var(--mint); }
+  .hero-lede { width: 520px; margin: 0 0 34px; font-size: 23px; line-height: 35px; color: var(--soft); }
+  .hero-actions { display: flex; align-items: center; gap: 14px; margin: 0 0 32px; }
+  .cred-row { display: flex; align-items: center; gap: 10px; }
+  .cred {
+    display: inline-block;
+    padding: 8px 14px 9px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: #D5E4E4;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 22px;
+    white-space: nowrap;
+  }
+
+  .hero-stage { position: absolute; left: 600px; top: 0; width: 900px; height: 930px; z-index: 2; }
+  .tilt-portrait { position: absolute; left: 10px; top: 300px; width: 430px; z-index: 1; transform: rotate(-3deg); }
+  .portrait-card { width: 430px; height: 560px; padding: 10px; background: var(--panel); border: 1px solid rgba(79, 227, 193, 0.5); border-radius: 34px; }
+  .portrait-card img { width: 408px; height: 538px; object-fit: cover; object-position: 50% 12%; border-radius: 24px; background: #041C24; }
+
+  .tilt-award { position: absolute; left: 432px; top: 300px; width: 410px; z-index: 2; transform: rotate(3deg); }
+  .award-card { width: 410px; min-height: 214px; padding: 24px 28px 26px; background: var(--gold); border: 2px solid var(--gold); border-radius: 28px; color: var(--ink); }
+  .award-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 14px; }
+  .award-tag { font-size: 16px; font-weight: 800; line-height: 22px; letter-spacing: 0.12em; }
+  .award-year { display: inline-flex; align-items: center; padding: 5px 12px 6px; background: var(--ink); border: 1px solid var(--ink); border-radius: 999px; color: var(--gold); font-family: var(--display); font-size: 17px; font-weight: 800; line-height: 22px; letter-spacing: 0.08em; }
+  .award-title { font-family: var(--display); font-size: 35px; font-weight: 800; line-height: 38px; letter-spacing: -0.03em; }
+  .award-sub { margin-top: 10px; font-size: 18px; line-height: 26px; font-weight: 600; color: rgba(4, 33, 42, 0.74); }
+
+  .qa-card { position: absolute; left: 468px; top: 588px; width: 396px; z-index: 3; padding: 22px 26px 24px; background: var(--card-dark); border: 1px solid rgba(246, 241, 231, 0.24); border-radius: 28px; }
+  .qa-head { display: flex; align-items: center; gap: 7px; margin-bottom: 12px; }
+  .qa-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; }
+  .qa-dot-a { background: var(--coral); }
+  .qa-dot-b { background: var(--mint); }
+  .qa-dot-c { background: var(--gold); }
+  .qa-name { margin-left: 8px; font-size: 16px; line-height: 22px; color: var(--muted); }
+  .qa-line { font-size: 18px; line-height: 32px; font-weight: 600; color: #D5E4E4; white-space: nowrap; }
+  .qa-line b { color: var(--mint); font-weight: 700; }
+  .qa-line i { color: var(--gold); font-style: normal; font-weight: 700; }
+
+  .start-card { position: absolute; left: 150px; top: 656px; width: 310px; z-index: 4; padding: 24px 26px 22px; background: var(--text); border: 2px solid var(--text); border-radius: 28px; color: var(--ink); }
+  .start-label { font-size: 15px; font-weight: 800; line-height: 20px; letter-spacing: 0.12em; }
+  .start-num { margin: 6px 0 2px; font-family: var(--display); font-size: 76px; font-weight: 800; line-height: 82px; letter-spacing: -0.05em; }
+  .start-text { font-size: 20px; font-weight: 700; line-height: 26px; }
+  .start-small { margin-top: 10px; font-size: 15px; line-height: 22px; color: rgba(4, 33, 42, 0.7); }
+
+  /* benefits */
+  .benefits { padding: 28px 0 112px; background: var(--bg); }
+  .benefit-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .benefit-card { min-height: 318px; padding: 36px 36px 38px; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; }
+  .icon-box { display: flex; align-items: center; justify-content: center; width: 66px; height: 66px; background: var(--panel-2); border: 1px solid rgba(79, 227, 193, 0.34); border-radius: 19px; }
+  .icon-box svg { display: block; width: 36px; height: 36px; }
+  .benefit-card h3 { margin: 26px 0 14px; font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 38px; letter-spacing: -0.03em; }
+  .benefit-card p { font-size: 21px; line-height: 32px; color: var(--muted); }
+
+  /* section headings */
+  .section-title { font-family: var(--display); font-size: 84px; font-weight: 800; line-height: 88px; letter-spacing: -0.045em; }
+  .section-title em { font-style: normal; color: var(--mint); }
+
+  /* expertise */
+  .services { padding: 112px 0 120px; background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .services .section-title { width: 1280px; margin-bottom: 56px; }
+  .offer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; }
+  .offer-card { display: flex; flex-direction: column; padding: 18px 18px 30px; background: var(--panel); border: 1px solid var(--line); border-radius: 32px; }
+  .offer-card img { width: 100%; height: 434px; object-fit: cover; border-radius: 24px; }
+  .offer-body { display: flex; flex-direction: column; flex: 1; padding: 26px 14px 0; }
+  .offer-label { margin-bottom: 10px; color: var(--mint); font-size: 16px; font-weight: 800; line-height: 22px; letter-spacing: 0.15em; }
+  .offer-card h3 { margin-bottom: 14px; font-family: var(--display); font-size: 38px; font-weight: 800; line-height: 42px; letter-spacing: -0.03em; }
+  .offer-text { margin-bottom: 24px; font-size: 21px; line-height: 32px; color: var(--muted); }
+  .offer-foot { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: auto; }
+  .offer-note { display: inline-flex; align-items: center; gap: 10px; color: var(--text); font-size: 18px; line-height: 24px; font-weight: 600; }
+  .offer-note-dot { display: inline-block; width: 9px; height: 9px; background: var(--coral); border-radius: 50%; }
+
+  /* in the lab */
+  .work { padding: 118px 0 120px; background: var(--bg); }
+  .work .section-title { width: 1400px; margin-bottom: 54px; }
+  .work-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 42px 28px; }
+  .work-item img { width: 354px; height: 263px; object-fit: cover; border-radius: 24px; border: 1px solid var(--line); }
+  .work-meta { display: flex; align-items: baseline; gap: 12px; margin-top: 18px; }
+  .work-num { color: var(--mint); font-size: 16px; font-weight: 700; line-height: 26px; letter-spacing: 0.06em; }
+  .work-item h3 { font-family: var(--display); font-size: 26px; font-weight: 800; line-height: 30px; letter-spacing: -0.025em; }
+  .work-item p { margin-top: 6px; font-size: 18px; line-height: 27px; color: var(--muted); }
+
+  /* experience journey */
+  .experience { padding: 112px 0 120px; background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .experience .section-title { width: 1400px; margin-bottom: 54px; }
+  .exp-grid { display: grid; grid-template-columns: 880px 592px; gap: 28px; align-items: start; }
+  .timeline { position: relative; }
+
+  .role-card { padding: 30px 32px 32px; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; margin-bottom: 24px; }
+  .role-featured { border: 1px solid rgba(79, 227, 193, 0.55); }
+  .role-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
+  .role-pills { display: flex; align-items: center; gap: 10px; }
+  .role-date { display: inline-block; padding: 7px 14px 8px; background: rgba(79, 227, 193, 0.1); border: 1px solid rgba(79, 227, 193, 0.36); border-radius: 999px; color: var(--mint); font-family: var(--display); font-size: 18px; font-weight: 700; line-height: 24px; letter-spacing: 0.02em; }
+  .role-now { display: inline-block; padding: 7px 14px 8px; background: var(--gold); border: 1px solid var(--gold); border-radius: 999px; color: var(--ink); font-size: 16px; font-weight: 800; line-height: 24px; letter-spacing: 0.1em; }
+  .logo-tile { display: flex; align-items: center; justify-content: center; width: 150px; height: 104px; background: var(--text); border-radius: 18px; }
+  .logo-tile img { width: 122px; height: 87px; object-fit: contain; }
+  .role-card h3 { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 38px; letter-spacing: -0.03em; }
+  .role-org { margin-top: 6px; font-size: 20px; line-height: 28px; font-weight: 600; color: var(--sky); }
+  .role-point { display: flex; align-items: flex-start; gap: 12px; margin-top: 12px; font-size: 20px; line-height: 31px; color: var(--muted); }
+  .role-dot { display: inline-block; width: 8px; height: 8px; margin-top: 12px; background: var(--mint); border-radius: 50%; }
+  .role-text { width: 760px; }
+
+  .role-row { display: flex; align-items: center; justify-content: space-between; padding: 22px 32px; background: var(--panel); border: 1px solid var(--line); border-radius: 24px; margin-bottom: 16px; }
+  .role-row h3 { font-family: var(--display); font-size: 27px; font-weight: 800; line-height: 32px; letter-spacing: -0.025em; }
+  .role-row .role-org { margin-top: 4px; font-size: 19px; line-height: 26px; color: var(--muted); }
+  .role-row-date { display: inline-block; padding: 7px 14px 8px; background: rgba(245, 196, 81, 0.1); border: 1px solid rgba(245, 196, 81, 0.4); border-radius: 999px; color: var(--gold); font-family: var(--display); font-size: 18px; font-weight: 700; line-height: 24px; white-space: nowrap; }
+
+  .edu-card { padding: 34px 36px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; margin-bottom: 28px; }
+  .card-label { margin-bottom: 24px; color: var(--gold); font-size: 16px; font-weight: 800; line-height: 22px; letter-spacing: 0.15em; }
+  .edu-item { padding-bottom: 24px; margin-bottom: 24px; border-bottom: 1px solid var(--line); }
+  .edu-item-last { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+  .edu-item h3 { font-family: var(--display); font-size: 29px; font-weight: 800; line-height: 34px; letter-spacing: -0.025em; }
+  .edu-school { margin-top: 8px; font-size: 19px; line-height: 28px; color: var(--muted); }
+  .edu-chip { display: inline-block; margin-top: 12px; padding: 6px 14px 7px; background: rgba(245, 196, 81, 0.12); border: 1px solid rgba(245, 196, 81, 0.45); border-radius: 999px; color: var(--gold); font-size: 16px; font-weight: 700; line-height: 22px; }
+  .reg-card { padding: 30px 36px 32px; background: var(--panel); border: 1px solid rgba(79, 227, 193, 0.45); border-radius: 28px; }
+  .reg-card .card-label { color: var(--mint); margin-bottom: 16px; }
+  .reg-card h3 { font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 40px; letter-spacing: -0.02em; }
+  .reg-text { margin-top: 8px; font-size: 20px; line-height: 31px; color: var(--muted); }
+
+  /* recognition */
+  .recognition { padding: 112px 0 120px; background: var(--bg); }
+  .recognition .section-title { width: 1400px; margin-bottom: 54px; }
+  .rec-grid { display: grid; grid-template-columns: 880px 592px; gap: 28px; align-items: start; }
+  .award-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-bottom: 28px; }
+  .rec-award { padding: 26px 28px 28px; background: var(--panel); border: 1px solid rgba(245, 196, 81, 0.55); border-radius: 28px; }
+  .rec-award-top { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 20px; }
+  .logo-tile-sm { width: 132px; height: 92px; border-radius: 16px; }
+  .logo-tile-sm img { width: 108px; height: 77px; }
+  .rec-year { display: inline-block; padding: 6px 14px 7px; background: var(--gold); border: 1px solid var(--gold); border-radius: 999px; color: var(--ink); font-family: var(--display); font-size: 18px; font-weight: 800; line-height: 24px; letter-spacing: 0.04em; }
+  .rec-award h3 { min-height: 72px; font-family: var(--display); font-size: 31px; font-weight: 800; line-height: 36px; letter-spacing: -0.025em; }
+  .rec-org { margin-top: 8px; font-size: 19px; line-height: 26px; font-weight: 600; color: var(--gold); }
+  .rec-list { padding: 30px 32px 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; }
+  .rec-list .card-label { color: var(--mint); margin-bottom: 20px; }
+  .rec-line { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px; font-size: 20px; line-height: 30px; color: var(--muted); }
+  .rec-dot { display: inline-block; width: 8px; height: 8px; margin-top: 11px; background: var(--gold); border-radius: 50%; }
+  .rec-text { width: 760px; }
+
+  .dev-card { padding: 34px 36px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; margin-bottom: 28px; }
+  .dev-item { padding-bottom: 20px; margin-bottom: 20px; border-bottom: 1px solid var(--line); }
+  .dev-item-last { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+  .dev-item h3 { font-family: var(--display); font-size: 25px; font-weight: 700; line-height: 31px; letter-spacing: -0.02em; }
+  .dev-date { margin-top: 4px; font-size: 18px; line-height: 26px; color: var(--gold); font-weight: 600; }
+  .ref-card { padding: 30px 36px 32px; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; }
+  .ref-card .card-label { color: var(--mint); margin-bottom: 20px; }
+  .ref-item { margin-bottom: 18px; }
+  .ref-name { font-size: 21px; line-height: 28px; font-weight: 700; color: var(--text); }
+  .ref-role { margin-top: 2px; font-size: 18px; line-height: 26px; color: var(--muted); }
+  .ref-note { margin-top: 6px; font-size: 17px; line-height: 26px; color: var(--mint); }
+
+  /* process */
+  .process { padding: 112px 0 120px; background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .process .section-title { width: 1320px; margin-bottom: 54px; }
+  .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .process-card { min-height: 384px; padding: 32px 30px 34px; background: var(--panel); border: 1px solid var(--line); border-radius: 28px; }
+  .step-no { display: inline-block; padding: 7px 14px 8px; background: rgba(79, 227, 193, 0.1); border: 1px solid rgba(79, 227, 193, 0.34); border-radius: 999px; color: var(--mint); font-family: var(--display); font-size: 23px; font-weight: 800; line-height: 26px; letter-spacing: 0.04em; }
+  .process-card h3 { margin: 26px 0 14px; font-family: var(--display); font-size: 34px; font-weight: 800; line-height: 38px; letter-spacing: -0.03em; }
+  .process-card p { font-size: 20px; line-height: 31px; color: var(--muted); }
+
+  /* closing */
+  .closing { padding: 116px 0 120px; background: var(--bg); }
+  .closing-box { padding: 86px 90px 84px; background: #0D3A45; border: 1px solid rgba(79, 227, 193, 0.38); border-radius: 40px; }
+  .closing-box .section-title { width: 1240px; font-size: 88px; line-height: 92px; margin-bottom: 24px; }
+  .closing-text { width: 880px; margin-bottom: 36px; font-size: 24px; line-height: 36px; color: var(--soft); }
+  .closing .btn { height: 64px; padding: 0 34px; font-size: 21px; }
+  .closing-note { display: flex; align-items: center; gap: 12px; margin-top: 26px; font-size: 18px; line-height: 28px; color: var(--muted); }
+  .closing-note a { color: var(--mint); font-weight: 600; }
+  .closing-note a:hover { color: var(--mint-soft); }
+  .note-sep { color: rgba(246, 241, 231, 0.4); }
+
+  /* footer */
+  .site-footer { padding: 82px 0 44px; background: #04202A; border-top: 1px solid var(--line); }
+  .footer-grid { display: grid; grid-template-columns: 420px 1fr 1fr 1fr 1fr; gap: 56px; }
+  .footer-brand .brand { margin-bottom: 24px; }
+  .footer-line { width: 390px; margin-bottom: 18px; font-size: 21px; line-height: 32px; color: var(--soft); }
+  .footer-role { color: var(--mint); font-size: 17px; line-height: 26px; font-weight: 600; }
+  .footer-col h4 { margin: 0 0 20px; color: var(--text); font-size: 17px; font-weight: 800; line-height: 24px; letter-spacing: 0.12em; text-transform: uppercase; }
+  .footer-col a { display: block; margin-bottom: 15px; color: var(--muted); font-size: 17px; line-height: 26px; }
+  .footer-col a:hover { color: var(--mint); }
+  .footer-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 66px; padding-top: 28px; border-top: 1px solid var(--line); }
+  .footer-copy { font-size: 16px; line-height: 24px; color: var(--muted); }
+  .footer-tag { font-size: 16px; line-height: 24px; color: var(--muted); }
+</style>
+</head>
+<body id="top">
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="12" fill="#4FE3C1"/>
+        <rect x="17" y="9" width="6" height="22" rx="2" fill="#04212A"/>
+        <rect x="9" y="17" width="22" height="6" rx="2" fill="#04212A"/>
+        <circle cx="31" cy="11" r="4.5" fill="#F5C451" stroke="#062A33" stroke-width="2"/>
+      </svg>
+      <span class="brand-name">KEVIN ONYONI</span>
+    </a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#services">Expertise</a>
+      <a href="#work">In the Lab</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-mint btn-header" href="mailto:oriangokevin16@gmail.com">Email me</a>
+  </div>
+</header>
+
+<section class="hero" id="about">
+  <div class="hero-word">KEVIN</div>
+  <div class="hero-glow"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">Medical Laboratory Scientist · Isebania, Kenya</p>
+      <h1>Results<br>you can<br><em>trust.</em></h1>
+      <p class="hero-lede">I am a medical laboratory scientist and quality assurance professional. I lead teams that deliver accurate test results and safer patient care.</p>
+      <div class="hero-actions">
+        <a class="btn btn-mint" href="#services">See my expertise</a>
+        <a class="btn btn-ghost" href="#contact">Contact me</a>
+      </div>
+      <div class="cred-row">
+        <span class="cred">KMLTTB licensed</span>
+        <span class="cred">ISO 15189</span>
+        <span class="cred">MSc student, JKUAT</span>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="tilt-portrait">
+        <div class="portrait-card">
+          <img src="assets/kevin-photo.webp" width="408" height="538" alt="Portrait of Oriango Kevin Onyoni">
+        </div>
+      </div>
+
+      <div class="tilt-award">
+        <div class="award-card">
+          <div class="award-head">
+            <span class="award-tag">GALAXY HOSPITAL</span>
+            <span class="award-year">2025</span>
+          </div>
+          <p class="award-title">Employee of the Year</p>
+          <p class="award-sub">One of four awards from Galaxy Hospital in 2025 and 2026.</p>
+        </div>
