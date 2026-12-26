@@ -2,10 +2,15 @@ Oriango Kevin Onyoni - Laboratory Manager and Head of Quality Assurance.
 
 Agent-cursor portfolio website (static HTML, CSS and a small build script).
 
+## Layout
+
+- `assets/` - SVG illustrations and the Galaxy Hospital logo
+- `src/` - source parts for `index.html` and the portrait photo `kevin-photo.webp`
+- `build.mjs` - builds the site into `dist/`, fetching `agents.js` (unchanged) from visionpictures.net and checking its sha256
+
 ## Run locally
 
-Open `index.html` directly, or run `node build.mjs` and serve `dist/`.
-The build fetches `agents.js` (unchanged) from visionpictures.net and checks its sha256.
+Run `node build.mjs` and open `dist/index.html`.
 
 ## Deploy
 
