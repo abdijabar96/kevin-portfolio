@@ -265,6 +265,11 @@ le-row-date">2021</span>
 <script>
 /* Intro animation glue: when the build animation ends, swap the fake browser for the real page. */
 (function () {
+  var origUrl = location.pathname + location.search + location.hash;
+  if (/^https?:$/.test(location.protocol) && !/[?&](chrome|render|reel|plain)/.test(location.search)) {
+    history.replaceState(null, '', location.pathname + (location.search ? location.search + '&' : '?') + 'chrome=0' + location.hash);
+    window.__cleanUrl = origUrl;
+  }
   var page = document.body.innerHTML;
   var bodyClass = document.body.className;
   var bodyStyle = document.body.getAttribute('style');
@@ -289,6 +294,7 @@ le-row-date">2021</span>
   }, 150);
 })();
 </script>
-<script src="agents.js" data-accent="#4FE3C1" data-url="kevin-sigma-ashen.vercel.app"></script>
+<script src="agents.js" data-accent="#4FE3C1"></script>
+<script>if (window.__cleanUrl && location.search.indexOf('chrome=0') > 0) window.addEventListener('DOMContentLoaded', function () { history.replaceState(null, '', window.__cleanUrl); });</script>
 </body>
 </html>
