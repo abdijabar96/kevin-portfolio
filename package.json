@@ -1,0 +1,9 @@
+{
+  "name": "kevin-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Oriango Kevin Onyoni - agent-cursor portfolio website",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}
